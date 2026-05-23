@@ -1,0 +1,65 @@
+{
+  "movement_id": "adduction",
+  "feature_columns": [
+    "age",
+    "sex_encoded",
+    "height_cm",
+    "weight_kg",
+    "bmi",
+    "activity_encoded",
+    "strength_decay",
+    "dynamic_velocity_factor"
+  ],
+  "target_columns": [
+    "rom_target_deg",
+    "SPEED",
+    "STABILITY"
+  ],
+  "n_neighbors": 9,
+  "weights": "distance",
+  "train_test_seed": 42,
+  "test_size": 0.2,
+  "n_train": 800,
+  "n_test": 200,
+  "mae_rom_target": 0.4670151398273347,
+  "mae_speed": 22.96456818722774,
+  "mae_stability": 0.3901072160017158,
+  "noise_baseline_rom": 2.5759999999999987,
+  "rom_target_std_test": 6.26376360906534,
+  "sklearn_version": "1.7.2",
+  "clinical_weighting": true,
+  "prior_blend": 0.0,
+  "feature_set": "full",
+  "feature_weights": {
+    "age": 0.33488039246999385,
+    "sex_encoded": 0.0017733693642493402,
+    "height_cm": 0.0016877455312121338,
+    "weight_kg": 0.006423591546329552,
+    "bmi": 0.24410261294648258,
+    "activity_encoded": 0.0054765197148795635,
+    "strength_decay": 0.3376441868495425,
+    "dynamic_velocity_factor": 0.0680115815773104
+  },
+  "feature_weights_vector": [
+    0.33488039246999385,
+    0.0017733693642493402,
+    0.0016877455312121338,
+    0.006423591546329552,
+    0.24410261294648258,
+    0.0054765197148795635,
+    0.3376441868495425,
+    0.0680115815773104
+  ],
+  "weight_tuning": true,
+  "weight_tuning_config": {
+    "feature_set": "full",
+    "prior_blend": 0.0,
+    "target_mix_rom": 1.0,
+    "target_mix_speed": 0.0,
+    "target_mix_stab": 0.0,
+    "mult_age": 1.3,
+    "mult_bmi": 1.6,
+    "mult_activity": 1.0,
+    "mult_anthro": 0.05
+  }
+}

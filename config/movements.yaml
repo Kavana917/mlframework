@@ -1,0 +1,211 @@
+abduction:
+  id: abduction
+  name: Abduction
+  primary_kinematic_axis: coronal_roll
+  healthy_rom_deg: [150, 175]
+  clinical:
+    bmi_threshold: 30
+    bmi_cap_max_deg: 150
+    bmi_reduction_fraction: 0.2
+  athlete_bump:
+    activity: active
+    bmi_max: 25
+    rom_max_deg: 175
+  trajectory:
+    dt: 0.02
+    hold_steps: 10
+    dynamic_steps: 15
+  primary_coord: arm_add_r
+  locked_coords:
+    arm_flex_r: 0.0
+    arm_rot_r: 0.0
+  tracked_bodies:
+    - humerus_r
+    - radius_r
+  hardware_angle_key: theta_roll_deg
+  # theta_roll_deg (hardware) = -arm_add_r_deg; Rajagopal arm_add_r: + = adduction, - = abduction
+  coord_sign: -1
+  abduction_sign: -1
+  dynamic_phases:
+    - dynamic_up
+    - dynamic_down
+  hold_phases:
+    - hold_start
+    - hold_peak
+    - hold_end
+
+adduction:
+  id: adduction
+  name: Adduction
+  primary_kinematic_axis: coronal_roll
+  healthy_rom_deg: [30, 50]
+  clinical:
+    bmi_threshold: 30
+    bmi_cap_max_deg: 45
+    bmi_reduction_fraction: 0.2
+  athlete_bump:
+    activity: active
+    bmi_max: 25
+    rom_max_deg: 52
+  trajectory:
+    dt: 0.02
+    hold_steps: 10
+    dynamic_steps: 15
+  primary_coord: arm_add_r
+  locked_coords:
+    arm_flex_r: 0.0
+    arm_rot_r: 0.0
+  tracked_bodies:
+    - humerus_r
+    - radius_r
+  hardware_angle_key: theta_roll_deg
+  # adduction: theta_roll_deg negative; arm_add_r_deg = -theta_roll_deg (positive at peak)
+  coord_sign: -1
+  dynamic_phases:
+    - dynamic_up
+    - dynamic_down
+  hold_phases:
+    - hold_start
+    - hold_peak
+    - hold_end
+
+flexion:
+  id: flexion
+  name: Flexion
+  primary_kinematic_axis: sagittal_pitch
+  healthy_rom_deg: [65, 88]
+  clinical:
+    bmi_threshold: 30
+    bmi_cap_max_deg: 85
+    bmi_reduction_fraction: 0.2
+  athlete_bump:
+    activity: active
+    bmi_max: 25
+    rom_max_deg: 90
+  trajectory:
+    dt: 0.02
+    hold_steps: 10
+    dynamic_steps: 15
+  primary_coord: arm_flex_r
+  hardware_angle_key: theta_pitch_deg
+  locked_coords:
+    arm_add_r: 0.0
+    arm_rot_r: 0.0
+  tracked_bodies:
+    - humerus_r
+    - radius_r
+  coord_sign: 1
+  angle_sign: 1
+  dynamic_phases:
+    - dynamic_up
+    - dynamic_down
+  hold_phases:
+    - hold_start
+    - hold_peak
+    - hold_end
+
+extension:
+  id: extension
+  name: Extension
+  primary_kinematic_axis: sagittal_pitch
+  healthy_rom_deg: [25, 50]
+  clinical:
+    bmi_threshold: 30
+    bmi_cap_max_deg: 45
+    bmi_reduction_fraction: 0.2
+  athlete_bump:
+    activity: active
+    bmi_max: 25
+    rom_max_deg: 52
+  trajectory:
+    dt: 0.02
+    hold_steps: 10
+    dynamic_steps: 15
+  primary_coord: arm_flex_r
+  hardware_angle_key: theta_pitch_deg
+  locked_coords:
+    arm_add_r: 0.0
+    arm_rot_r: 0.0
+  tracked_bodies:
+    - humerus_r
+    - radius_r
+  coord_sign: 1
+  angle_sign: -1
+  hold_tremor_scale: 0.58
+  dynamic_phases:
+    - dynamic_up
+    - dynamic_down
+  hold_phases:
+    - hold_start
+    - hold_peak
+    - hold_end
+
+internal_rotation:
+  id: internal_rotation
+  name: Internal Rotation
+  primary_kinematic_axis: axial_yaw
+  healthy_rom_deg: [50, 85]
+  clinical:
+    bmi_threshold: 30
+    bmi_cap_max_deg: 80
+    bmi_reduction_fraction: 0.2
+  athlete_bump:
+    activity: active
+    bmi_max: 25
+    rom_max_deg: 90
+  trajectory:
+    dt: 0.02
+    hold_steps: 10
+    dynamic_steps: 15
+  primary_coord: arm_rot_r
+  hardware_angle_key: theta_yaw_deg
+  locked_coords:
+    arm_add_r: 0.0
+    arm_flex_r: 0.0
+  tracked_bodies:
+    - humerus_r
+    - radius_r
+  coord_sign: 1
+  angle_sign: 1
+  dynamic_phases:
+    - dynamic_up
+    - dynamic_down
+  hold_phases:
+    - hold_start
+    - hold_peak
+    - hold_end
+
+external_rotation:
+  id: external_rotation
+  name: External Rotation
+  primary_kinematic_axis: axial_yaw
+  healthy_rom_deg: [45, 80]
+  clinical:
+    bmi_threshold: 30
+    bmi_cap_max_deg: 75
+    bmi_reduction_fraction: 0.2
+  athlete_bump:
+    activity: active
+    bmi_max: 25
+    rom_max_deg: 85
+  trajectory:
+    dt: 0.02
+    hold_steps: 10
+    dynamic_steps: 15
+  primary_coord: arm_rot_r
+  hardware_angle_key: theta_yaw_deg
+  locked_coords:
+    arm_add_r: 0.0
+    arm_flex_r: 0.0
+  tracked_bodies:
+    - humerus_r
+    - radius_r
+  coord_sign: 1
+  angle_sign: -1
+  dynamic_phases:
+    - dynamic_up
+    - dynamic_down
+  hold_phases:
+    - hold_start
+    - hold_peak
+    - hold_end

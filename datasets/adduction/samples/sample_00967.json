@@ -1,0 +1,28 @@
+{
+  "sample_id": 967,
+  "movement": "adduction",
+  "age": 47.40397593219524,
+  "sex": "F",
+  "height_cm": 161.17,
+  "weight_kg": 52.28,
+  "activity_level": "sedentary",
+  "profile": {
+    "bmi": 20.13,
+    "strength_decay": 0.926,
+    "sarcopenia_years": 7.4,
+    "noise_amplitude_rad": 0.04481,
+    "jerk_filter_passes": 3,
+    "dynamic_velocity_factor": 0.3597
+  },
+  "rom_target_deg": 37.04,
+  "metrics": {
+    "ROM": 39.118,
+    "SPEED": 58.6871,
+    "STABILITY": 2.1477,
+    "stability_sd_start": 1.1882,
+    "stability_sd_peak": 2.1477,
+    "stability_sd_end": 2.4045
+  },
+  "trajectory_csv": "samples\\sample_00967_trajectory.csv",
+  "n_steps": 60
+}

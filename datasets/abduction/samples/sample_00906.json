@@ -1,0 +1,28 @@
+{
+  "sample_id": 906,
+  "movement": "abduction",
+  "age": 60.60308041735273,
+  "sex": "F",
+  "height_cm": 165.28,
+  "weight_kg": 113.82,
+  "activity_level": "active",
+  "profile": {
+    "bmi": 41.67,
+    "strength_decay": 0.794,
+    "sarcopenia_years": 20.6,
+    "noise_amplitude_rad": 0.02139,
+    "jerk_filter_passes": 1,
+    "dynamic_velocity_factor": 1.8311
+  },
+  "rom_target_deg": 103.22,
+  "metrics": {
+    "ROM": 105.24,
+    "SPEED": 852.1815,
+    "STABILITY": 1.3288,
+    "stability_sd_start": 1.463,
+    "stability_sd_peak": 1.3288,
+    "stability_sd_end": 0.8441
+  },
+  "trajectory_csv": "samples\\sample_00906_trajectory.csv",
+  "n_steps": 60
+}

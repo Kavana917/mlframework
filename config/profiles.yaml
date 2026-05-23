@@ -1,0 +1,67 @@
+demographics:
+  age: [18, 80]
+  sex: [M, F]
+  activity_levels: [sedentary, moderate, active]
+  # Sex-specific height (cm), Gaussian then clamped to min/max
+  height_cm:
+    M:
+      mean: 175
+      std: 7
+      min: 160
+      max: 195
+    F:
+      mean: 162
+      std: 6
+      min: 145
+      max: 180
+  # Target BMI strata (weighted); weight_kg = BMI * (height_m)^2
+  bmi_strata:
+    - id: normal
+      weight: 0.38
+      min: 18.0
+      max: 24.9
+    - id: overweight
+      weight: 0.32
+      min: 25.0
+      max: 29.9
+    - id: obese
+      weight: 0.30
+      min: 30.0
+      max: 42.0
+
+activity:
+  # noise: all phases; jerk filter: dynamic ramps only
+  # dynamic_velocity_factor: peak ramp speed (higher = faster dynamic_up/down -> higher SPEED)
+  sedentary:
+    noise_amplitude_rad: 0.04
+    jerk_filter_passes: 3
+    dynamic_velocity_factor: 0.38
+  moderate:
+    noise_amplitude_rad: 0.02
+    jerk_filter_passes: 2
+    dynamic_velocity_factor: 1.0
+  active:
+    noise_amplitude_rad: 0.008
+    jerk_filter_passes: 1
+    dynamic_velocity_factor: 2.15
+
+# Sarcopenia: flat prime-age band, then progressive decline (Type II / velocity / tremor)
+strength_decay:
+  plateau_until_age: 40
+  slope_per_year_after_plateau: 0.01
+  min_factor: 0.55
+  max_factor: 1.0
+
+sarcopenia_effects:
+  # dynamic_velocity_factor *= blend floor + weight*strength_decay (older/slower ramps)
+  velocity_strength_floor: 0.28
+  velocity_strength_weight: 0.72
+  # Extra hold-phase tremor after plateau age (radians)
+  noise_rad_per_year_after_plateau: 0.00065
+  max_noise_amplitude_rad: 0.09
+  reduce_jerk_passes_after_age: 58
+  min_jerk_filter_passes: 1
+
+reference:
+  height_cm: 170
+  weight_kg: 75

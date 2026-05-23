@@ -1,0 +1,125 @@
+{
+  "rom_goal_deg": 3.0,
+  "movements": {
+    "abduction": {
+      "movement_id": "abduction",
+      "n_neighbors": 3,
+      "tuning_holdout": {
+        "mae_rom_target": 1.7223822417835486,
+        "mae_speed": 27.945114213319812,
+        "mae_stability": 0.4047620076455368
+      },
+      "rom_goal_deg": 3.0,
+      "rom_goal_met": true,
+      "feature_set": "full",
+      "prior_blend": 0.0,
+      "target_mix_rom": 1.0,
+      "target_mix_speed": 0.0,
+      "target_mix_stab": 0.0,
+      "mult_age": 1.3,
+      "mult_bmi": 1.9000000000000001,
+      "mult_activity": 1.3,
+      "mult_anthro": 0.05
+    },
+    "adduction": {
+      "movement_id": "adduction",
+      "n_neighbors": 9,
+      "tuning_holdout": {
+        "mae_rom_target": 0.4670151398273347,
+        "mae_speed": 22.96456818722774,
+        "mae_stability": 0.3901072160017158
+      },
+      "rom_goal_deg": 3.0,
+      "rom_goal_met": true,
+      "feature_set": "full",
+      "prior_blend": 0.0,
+      "target_mix_rom": 1.0,
+      "target_mix_speed": 0.0,
+      "target_mix_stab": 0.0,
+      "mult_age": 1.3,
+      "mult_bmi": 1.6,
+      "mult_activity": 1.0,
+      "mult_anthro": 0.05
+    },
+    "flexion": {
+      "movement_id": "flexion",
+      "n_neighbors": 7,
+      "tuning_holdout": {
+        "mae_rom_target": 0.8417300353551659,
+        "mae_speed": 26.037136526994463,
+        "mae_stability": 0.3914753356887968
+      },
+      "rom_goal_deg": 3.0,
+      "rom_goal_met": true,
+      "feature_set": "full",
+      "prior_blend": 0.0,
+      "target_mix_rom": 1.0,
+      "target_mix_speed": 0.0,
+      "target_mix_stab": 0.0,
+      "mult_age": 1.3,
+      "mult_bmi": 1.9000000000000001,
+      "mult_activity": 1.3,
+      "mult_anthro": 0.05
+    },
+    "extension": {
+      "movement_id": "extension",
+      "n_neighbors": 9,
+      "tuning_holdout": {
+        "mae_rom_target": 0.43763434619347874,
+        "mae_speed": 14.112616643781289,
+        "mae_stability": 0.22625060501017025
+      },
+      "rom_goal_deg": 3.0,
+      "rom_goal_met": true,
+      "feature_set": "full",
+      "prior_blend": 0.0,
+      "target_mix_rom": 1.0,
+      "target_mix_speed": 0.0,
+      "target_mix_stab": 0.0,
+      "mult_age": 1.3,
+      "mult_bmi": 1.6,
+      "mult_activity": 1.0,
+      "mult_anthro": 0.05
+    },
+    "internal_rotation": {
+      "movement_id": "internal_rotation",
+      "n_neighbors": 9,
+      "tuning_holdout": {
+        "mae_rom_target": 0.7873626311349173,
+        "mae_speed": 25.88723506186774,
+        "mae_stability": 0.39010759395354844
+      },
+      "rom_goal_deg": 3.0,
+      "rom_goal_met": true,
+      "feature_set": "full",
+      "prior_blend": 0.0,
+      "target_mix_rom": 1.0,
+      "target_mix_speed": 0.0,
+      "target_mix_stab": 0.0,
+      "mult_age": 1.3,
+      "mult_bmi": 1.6,
+      "mult_activity": 1.0,
+      "mult_anthro": 0.05
+    },
+    "external_rotation": {
+      "movement_id": "external_rotation",
+      "n_neighbors": 9,
+      "tuning_holdout": {
+        "mae_rom_target": 0.7300618498806662,
+        "mae_speed": 24.225738693857515,
+        "mae_stability": 0.3907417858860784
+      },
+      "rom_goal_deg": 3.0,
+      "rom_goal_met": true,
+      "feature_set": "full",
+      "prior_blend": 0.0,
+      "target_mix_rom": 1.0,
+      "target_mix_speed": 0.0,
+      "target_mix_stab": 0.0,
+      "mult_age": 1.3,
+      "mult_bmi": 1.6,
+      "mult_activity": 1.0,
+      "mult_anthro": 0.05
+    }
+  }
+}
